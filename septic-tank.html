@@ -82,7 +82,22 @@
 .tank-table-wrap{width:100%;min-width:0;}
 
 .tank-table:has(th:nth-child(3)){min-width:560px;}
-</style></head>
+</style>
+<style>
+/* Smaller product subheadings; main section headings remain unchanged. */
+.rs-portfolio-area .rs-portfolio-details-content h3.rs-portfolio-details-title {
+    font-size: 21px !important;
+    line-height: 1.4 !important;
+    margin-top: 20px !important;
+    margin-bottom: 10px !important;
+}
+@media (max-width: 767px) {
+    .rs-portfolio-area .rs-portfolio-details-content h3.rs-portfolio-details-title {
+        font-size: 19px !important;
+    }
+}
+</style>
+</head>
 <body class="rs-smoother-yes rtl">
 <!-- preloader start -->
 <div id="rs-mouse">
