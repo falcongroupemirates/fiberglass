@@ -593,30 +593,81 @@ Sidebar Toggle
         }
 
        
-        // Menu Active
-        const currentPath = window.location.pathname.split('/').pop();
-        const menuLinks = document.querySelectorAll('.multipage-menu a');
-        menuLinks.forEach(link => {
-            const linkPath = link.getAttribute('href');
-            if (linkPath === currentPath || (currentPath === '' && linkPath === 'index.html')) {
-                link.classList.add('active');
-                let parentLi = link.parentElement;
-                while (parentLi) {
-                    if (parentLi.tagName === 'LI') {
-                        parentLi.classList.add('active');
+        // Shared desktop and mobile navigation
+        // Load the current centralized menu before MeanMenu copies it.
+        // Change this version when publishing another nav-menu.js revision.
+        const sharedNavUrl = "/assets/js/nav-menu.js?v=3";
+
+        function initializeNavigation() {
+            // Menu Active
+            const currentPath = window.location.pathname.split('/').pop();
+            const menuLinks = document.querySelectorAll('.multipage-menu a');
+            menuLinks.forEach(link => {
+                const linkPath = link.getAttribute('href');
+                if (linkPath === currentPath || (currentPath === '' && linkPath === 'index.html')) {
+                    link.classList.add('active');
+                    let parentLi = link.parentElement;
+                    while (parentLi) {
+                        if (parentLi.tagName === 'LI') {
+                            parentLi.classList.add('active');
+                        }
+                        parentLi = parentLi.parentElement;
                     }
-                    parentLi = parentLi.parentElement;
                 }
+            });
+
+            /* Mobile Menu Js */
+            var mobileSource = $("#mobile-menu");
+            if (!mobileSource.length) {
+                mobileSource = $("#mobile-menu-two");
             }
-        });
+            if (mobileSource.length && typeof $.fn.meanmenu === "function") {
+                mobileSource.meanmenu({
+                    meanMenuContainer: ".mobile-menu",
+                    meanScreenWidth: "1199",
+                    meanExpand: ['<i class="fa-regular fa-plus"></i>'],
+                });
+            }
+        }
 
+        function loadSharedNavigation() {
+            const navs = document.querySelectorAll('#mobile-menu, #mobile-menu-two');
+            const isFalconCore = /^(www[.])?falconcoreind[.]com$/i.test(window.location.hostname);
 
-        /* Mobile Menu Js */
-        $("#mobile-menu").meanmenu({
-            meanMenuContainer: ".mobile-menu",
-            meanScreenWidth: "1199",
-            meanExpand: ['<i class="fa-regular fa-plus"></i>'],
-        });
+            // Keep the original initialization on other sites or headers.
+            if (!isFalconCore || !navs.length) {
+                initializeNavigation();
+                return;
+            }
+
+            const expectedUrl = new URL(sharedNavUrl, window.location.origin).href;
+            const currentScriptPresent = Array.from(document.querySelectorAll('script[src]'))
+                .some(script => script.src === expectedUrl);
+            const allMenusFilled = Array.from(navs).every(nav =>
+                nav.querySelector('ul.multipage-menu li a')
+            );
+
+            // A page with the current script already loaded needs no duplicate load.
+            if (currentScriptPresent && allMenusFilled) {
+                initializeNavigation();
+                return;
+            }
+
+            // Older or missing page-level script references are handled here.
+            // On a loading error, preserve the existing navigation as a fallback.
+            const sharedScript = document.createElement('script');
+            sharedScript.src = sharedNavUrl;
+            sharedScript.async = true;
+            sharedScript.onload = initializeNavigation;
+            sharedScript.onerror = function () {
+                console.warn('Shared navigation could not be loaded; using existing menu.');
+                initializeNavigation();
+            };
+            document.head.appendChild(sharedScript);
+        }
+
+        loadSharedNavigation();
+
 
         /*======================================
           One Page overlay close
