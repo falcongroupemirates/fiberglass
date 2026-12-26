@@ -2,6 +2,249 @@
     "use strict";
     var windowOn = $(window);
 
+    /* FALCON FIBER GLASS - SHARED SITE HEADER
+       Approved homepage header for desktop and mobile navigation.
+       Edit this block to update every page that uses this shared JavaScript.
+       Keep existing static headers as a fallback when JavaScript is disabled. */
+    const fiberglassSharedHeader = `
+        <div class="rs-header-area rs-header-two header-transparent has-bg-blue has-border rs-sticky-header" id="rs-sticky-header">
+            <div class="container-fluid">
+                <div class="rs-header-inner">
+                    <div class="rs-header-left">
+                        <div class="rs-header-logo">
+                            <a href="/"><img src="/assets/images/logo/Falcon-core-industries-log-Dubai.png" alt="Falcon Fiber Glass – Home"></a>
+                        </div>
+                    </div>
+                    <div class="rs-header-menu">
+                        <nav id="mobile-menu" class="main-menu">
+                            <ul class="multipage-menu">
+                                <li class="has-mega-menu menu-item-has-children">
+                                    <a href="/">Home</a>
+                                </li>
+                                <!-- about menu -->
+                                <li class="menu-item-has-children">
+                                    <a href="/about-us.html">About Us</a>
+                                   <!-- <ul class="submenu last-children">
+                                        <li>
+                                            <a href="/about-us.html">About Us </a>
+                                        </li>
+                                        <li>
+                                            <a href="/about-us.html">About Us </a>
+                                        </li>
+                                    </ul>-->
+                                </li>
+
+                                <li class="menu-item-has-children">
+                                    <a href="javascript:void(0)">Products</a>
+                                    <ul class="submenu last-children">
+                                        <li class=" has-arrow">
+                                            <a href="/fiberglass-storage-tank.html">Fiberglass Storage Tanks</a>
+                                            <ul class="submenu">
+                                                <li><a href="/frp-water-storage-tanks.html">FRP Water Storage Tanks </a></li>
+                                                <li><a href="/frp-chemical-storage-tanks.html">FRP Chemical Storage Tanks  </a></li>
+                                                <li><a href="/frp-sewage-tanks.html">FRP Sewage Tanks   </a></li>
+                                                <li><a href="/frp-septic-tank.html">FRP Septic Tanks   </a></li>
+                                                <li><a href="/undergroud-fiberglass-tanks.html">Underground Fiberglass Tanks  </a></li>
+                                                <li><a href="/vertical-fiberglass-tank.html">Vertical Fiberglass Tanks   </a></li>
+                                                <li><a href="/horizontal-fiberglass-tanks.html">Horizontal Fiberglass Tanks  </a></li>
+                                                <li><a href="/industrial-frp-storage-tank.html">Industrial FRP Storage Tanks  </a></li>
+                                                <li><a href="/fiberglass-process-tanks.html">Fiberglass Process Tanks  </a></li>
+                                                <li><a href="/fiberglass-fire-water-tank.html">Fiberglass Fire Water Tanks  </a></li>
+                                                <li><a href="/fiberglass-rain-water-storage-tank.html">Fiberglass Rainwater Tanks  </a></li>
+
+                                            </ul>
+                                        </li>
+                                        <li class=" has-arrow">
+                                            <a href="/sewerage-tank.html">Sewerage Tank</a>
+                                            <ul class="submenu">
+                                                <li><a href="/septic-tank.html">Septic Tank</a></li>
+                                                <li><a href="/sewage-holding-tank.html">Sewage Holding Tank</a></li>
+                                                <li><a href="/sewage-treatment-tank.html">Sewage Treatment Tank </a></li>
+                                                <li><a href="/sludge-holding-tank.html">Sludge Holding Tank </a></li>
+                                                <li><a href="/disinfection-tank.html">Disinfection Tank </a></li>
+                                                <li><a href="/anaerobic-treatment-tank.html">Anaerobic Treatment Tank </a></li>
+                                                <li><a href="/imhoff-tank.html">Imhoff Tank </a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="/fiberglass-piping.html">Fiberglass Piping</a> </li>
+                                        <li><a href="/grp-water-tank.html">GRP Water Tank</a></li>
+                                        <li><a href="/grp-chambers.html">GRP Manholes/Chambers</a></li>
+                                        <li><a href="/grp-panel-tanks.html">Panel GRP Tanks</a></li>
+                                        <li><a href="/frp-lamination.html">FRP Lamination</a></li>
+                                        <li><a href="/grp-molds.html">GRP Molds</a></li>
+                                        <li><a href="/grp-shutter.html">GRP Shutter</a></li>
+                                        <li><a href="/grp-septic-tank.html">GRP Septic Tank</a></li>
+                                        <li><a href="/fiberglass-industrial-flooring.html">Fiberglass Industrial Flooring</a></li>
+                                        <li><a href="/fiberglass-ayurvedic-products.html">Fiberglass Ayurvedic Products</a></li>
+                                        <li><a href="/fiberglass-bathroom-products.html">Fiberglass Bathroom Products</a></li>
+                                        <li><a href="/fiberglass-plant-pots.html">Fiberglass Plant Pots</a></li>
+                                    </ul>
+                                </li>
+
+                                <!-- elements menu -->
+                                <li class="has-mega-menu menu-item-has-children">
+                                    <a href="javascript:void(0)">Services</a>
+                                </li>
+                                <li class="menu-item-has-children">
+                                    <a href="#">Gallery</a>
+                                </li>
+                                 <li class="menu-item-has-children">
+                                    <a href="/contact-us.html">Contact Us</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="rs-header-right">
+                        <!-- call start -->
+                        <div class="rs-header-call">
+                            <h6><a href="tel:+97166789978"><i class="fa fa-phone"></i>   +971 6 678 9978</a></h6>
+                        </div>
+                        <!-- call end -->
+
+                          <!-- call start -->
+                        <div class="rs-header-call">
+                            <h6><a href="mailto:info@falconfiberglassuae.com"><i class="fa fa-envelope"></i>info@falconfiberglassuae.com</a></h6>
+                        </div>
+                        <!-- call end -->
+
+                        <!-- sidebar start -->
+                        <div class="rs-header-hamburger has-theme-red">
+                            <div class="sidebar-toggle">
+                                <a class="bar-icon" href="javascript:void(0)" aria-label="Open menu">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20"
+                                        fill="none">
+                                        <path
+                                            d="M8.55566 11H1.55566C1.29045 11 1.03609 11.1054 0.848557 11.2929C0.661021 11.4804 0.555664 11.7348 0.555664 12V19C0.555664 19.2652 0.661021 19.5196 0.848557 19.7071C1.03609 19.8946 1.29045 20 1.55566 20H8.55566C8.82088 20 9.07523 19.8946 9.26277 19.7071C9.45031 19.5196 9.55566 19.2652 9.55566 19V12C9.55566 11.7348 9.45031 11.4804 9.26277 11.2929C9.07523 11.1054 8.82088 11 8.55566 11ZM7.55566 18H2.55566V13H7.55566V18ZM19.5557 0H12.5557C12.2904 0 12.0361 0.105357 11.8486 0.292893C11.661 0.48043 11.5557 0.734784 11.5557 1V8C11.5557 8.26522 11.661 8.51957 11.8486 8.70711C12.0361 8.89464 12.2904 9 12.5557 9H19.5557C19.8209 9 20.0752 8.89464 20.2628 8.70711C20.4503 8.51957 20.5557 8.26522 20.5557 8V1C20.5557 0.734784 20.4503 0.48043 20.2628 0.292893C20.0752 0.105357 19.8209 0 19.5557 0ZM18.5557 7H13.5557V2H18.5557V7ZM19.5557 11H12.5557C12.2904 11 12.0361 11.1054 11.8486 11.2929C11.661 11.4804 11.5557 11.7348 11.5557 12V19C11.5557 19.2652 11.661 19.5196 11.8486 19.7071C12.0361 19.8946 12.2904 20 12.5557 20H19.5557C19.8209 20 20.0752 19.8946 20.2628 19.7071C20.4503 19.5196 20.5557 19.2652 20.5557 19V12C20.5557 11.7348 20.4503 11.4804 20.2628 11.2929C20.0752 11.1054 19.8209 11 19.5557 11ZM18.5557 18H13.5557V13H18.5557V18ZM8.55566 0H1.55566C1.29045 0 1.03609 0.105357 0.848557 0.292893C0.661021 0.48043 0.555664 0.734784 0.555664 1V8C0.555664 8.26522 0.661021 8.51957 0.848557 8.70711C1.03609 8.89464 1.29045 9 1.55566 9H8.55566C8.82088 9 9.07523 8.89464 9.26277 8.70711C9.45031 8.51957 9.55566 8.26522 9.55566 8V1C9.55566 0.734784 9.45031 0.48043 9.26277 0.292893C9.07523 0.105357 8.82088 0 8.55566 0ZM7.55566 7H2.55566V2H7.55566V7Z"
+                                            fill="#616161"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- sidebar end -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="rs-header-area rs-header-two header-transparent has-bg-blue has-border">
+            <div class="container-fluid">
+                <div class="rs-header-inner">
+                    <div class="rs-header-left">
+                        <div class="rs-header-logo">
+                            <a href="/"><img src="/assets/images/logo/Falcon-core-industries-log-Dubai.png" alt="Falcon Fiber Glass – Home"></a>
+                        </div>
+                    </div>
+                    <div class="rs-header-menu">
+                        <nav id="mobile-menu-two" class="main-menu">
+                            <ul class="multipage-menu">
+                                <li class="has-mega-menu menu-item-has-children">
+                                    <a href="/">Home </a>
+                                </li>
+                                <!-- about menu -->
+                                <li class="menu-item-has-children">
+                                    <a href="/about-us.html">About Us</a>
+                                </li>
+                                <!-- page menu -->
+                                <li class="menu-item-has-children">
+                                    <a href="javascript:void(0)">Products</a>
+                                    <ul class="submenu last-children">
+                                        <li class=" has-arrow">
+                                            <a href="/fiberglass-storage-tank.html">Fiberglass Storage Tanks</a>
+                                            <ul class="submenu">
+                                                <li><a href="/frp-water-storage-tanks.html">FRP Water Storage Tanks </a></li>
+                                                <li><a href="/frp-chemical-storage-tanks.html">FRP Chemical Storage Tanks  </a></li>
+                                                <li><a href="/frp-sewage-tanks.html">FRP Sewage Tanks   </a></li>
+                                                <li><a href="/frp-septic-tank.html">FRP Septic Tanks   </a></li>
+                                                <li><a href="/undergroud-fiberglass-tanks.html">Underground Fiberglass Tanks  </a></li>
+                                                <li><a href="/vertical-fiberglass-tank.html">Vertical Fiberglass Tanks   </a></li>
+                                                <li><a href="/horizontal-fiberglass-tanks.html">Horizontal Fiberglass Tanks  </a></li>
+                                                <li><a href="/industrial-frp-storage-tank.html">Industrial FRP Storage Tanks  </a></li>
+                                                <li><a href="/fiberglass-process-tanks.html">Fiberglass Process Tanks  </a></li>
+                                                <li><a href="/fiberglass-fire-water-tank.html">Fiberglass Fire Water Tanks  </a></li>
+                                                <li><a href="/fiberglass-rain-water-storage-tank.html">Fiberglass Rainwater Tanks  </a></li>
+                                            </ul>
+                                        </li>
+                                        <li class=" has-arrow">
+                                            <a href="/sewerage-tank.html">Sewerage Tank</a>
+                                            <ul class="submenu">
+                                                <li><a href="/septic-tank.html">Septic Tank</a></li>
+                                                <li><a href="/sewage-holding-tank.html">Sewage Holding Tank</a></li>
+                                                <li><a href="/sewage-treatment-tank.html">Sewage Treatment Tank </a></li>
+                                                <li><a href="/sludge-holding-tank.html">Sludge Holding Tank </a></li>
+                                                <li><a href="/disinfection-tank.html">Disinfection Tank </a></li>
+                                                <li><a href="/anaerobic-treatment-tank.html">Anaerobic Treatment Tank </a></li>
+                                                <li><a href="/imhoff-tank.html">Imhoff Tank </a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="/fiberglass-piping.html">Fiberglass Piping</a> </li>
+                                        <li><a href="/grp-water-tank.html">GRP Water Tank</a></li>
+                                        <li><a href="/grp-chambers.html">GRP Manholes/Chambers</a></li>
+                                        <li><a href="/grp-panel-tanks.html">Panel GRP Tanks</a></li>
+                                        <li><a href="/frp-lamination.html">FRP Lamination</a></li>
+                                        <li><a href="/grp-molds.html">GRP Molds</a></li>
+                                        <li><a href="/grp-shutter.html">GRP Shutter</a></li>
+                                        <li><a href="/grp-septic-tank.html">GRP Septic Tank</a></li>
+                                        <li><a href="/fiberglass-industrial-flooring.html">Fiberglass Industrial Flooring</a></li>
+                                        <li><a href="/fiberglass-ayurvedic-products.html">Fiberglass Ayurvedic Products</a></li>
+                                        <li><a href="/fiberglass-bathroom-products.html">Fiberglass Bathroom Products</a></li>
+                                        <li><a href="/fiberglass-plant-pots.html">Fiberglass Plant Pots</a></li>
+                                    </ul>
+                                </li>
+                                <!-- elements menu -->
+                                <li class="has-mega-menu menu-item-has-children">
+                                    <a href="javascript:void(0)">Services</a>
+                                </li>
+                                <li class="menu-item-has-children">
+                                    <a href="#">Gallery</a>
+                                </li>
+                                <li class="menu-item-has-children">
+                                    <a href="/contact-us.html">Contact Us</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="rs-header-right">
+                        <!-- call start -->
+                        <div class="rs-header-call">
+                            <h6><a href="tel:+97166789978"><i class="fa fa-phone"></i>   +971 6 678 9978</a></h6>
+                        </div>
+                        <!-- call end -->
+
+                          <!-- call start -->
+                        <div class="rs-header-call">
+                            <h6><a href="mailto:info@falconfiberglassuae.com"><i class="fa fa-envelope"></i>info@falconfiberglassuae.com</a></h6>
+                        </div>
+                        <!-- call end -->
+<br>
+                        <!-- sidebar start -->
+                        <div class="rs-header-hamburger has-theme-red">
+                            <div class="sidebar-toggle">
+                                <a class="bar-icon" href="javascript:void(0)" aria-label="Open menu">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20"
+                                        fill="none">
+                                        <path
+                                            d="M8.55566 11H1.55566C1.29045 11 1.03609 11.1054 0.848557 11.2929C0.661021 11.4804 0.555664 11.7348 0.555664 12V19C0.555664 19.2652 0.661021 19.5196 0.848557 19.7071C1.03609 19.8946 1.29045 20 1.55566 20H8.55566C8.82088 20 9.07523 19.8946 9.26277 19.7071C9.45031 19.5196 9.55566 19.2652 9.55566 19V12C9.55566 11.7348 9.45031 11.4804 9.26277 11.2929C9.07523 11.1054 8.82088 11 8.55566 11ZM7.55566 18H2.55566V13H7.55566V18ZM19.5557 0H12.5557C12.2904 0 12.0361 0.105357 11.8486 0.292893C11.661 0.48043 11.5557 0.734784 11.5557 1V8C11.5557 8.26522 11.661 8.51957 11.8486 8.70711C12.0361 8.89464 12.2904 9 12.5557 9H19.5557C19.8209 9 20.0752 8.89464 20.2628 8.70711C20.4503 8.51957 20.5557 8.26522 20.5557 8V1C20.5557 0.734784 20.4503 0.48043 20.2628 0.292893C20.0752 0.105357 19.8209 0 19.5557 0ZM18.5557 7H13.5557V2H18.5557V7ZM19.5557 11H12.5557C12.2904 11 12.0361 11.1054 11.8486 11.2929C11.661 11.4804 11.5557 11.7348 11.5557 12V19C11.5557 19.2652 11.661 19.5196 11.8486 19.7071C12.0361 19.8946 12.2904 20 12.5557 20H19.5557C19.8209 20 20.0752 19.8946 20.2628 19.7071C20.4503 19.5196 20.5557 19.2652 20.5557 19V12C20.5557 11.7348 20.4503 11.4804 20.2628 11.2929C20.0752 11.1054 19.8209 11 19.5557 11ZM18.5557 18H13.5557V13H18.5557V18ZM8.55566 0H1.55566C1.29045 0 1.03609 0.105357 0.848557 0.292893C0.661021 0.48043 0.555664 0.734784 0.555664 1V8C0.555664 8.26522 0.661021 8.51957 0.848557 8.70711C1.03609 8.89464 1.29045 9 1.55566 9H8.55566C8.82088 9 9.07523 8.89464 9.26277 8.70711C9.45031 8.51957 9.55566 8.26522 9.55566 8V1C9.55566 0.734784 9.45031 0.48043 9.26277 0.292893C9.07523 0.105357 8.82088 0 8.55566 0ZM7.55566 7H2.55566V2H7.55566V7Z"
+                                            fill="#616161"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- sidebar end -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+
+    // Install before the original sticky, sidebar and MeanMenu listeners.
+    if (/^(www[.])?falconfiberglassuae[.]com$/i.test(window.location.hostname)) {
+        const existingHeaderArea = document.querySelector('header .rs-header-area');
+        const existingHeader = existingHeaderArea && existingHeaderArea.closest('header');
+        if (existingHeader) {
+            existingHeader.innerHTML = fiberglassSharedHeader;
+        }
+    }
+
+
     /* Windows Load */
     $(window).on('load', function () {
         wowAnimation();
@@ -593,81 +836,32 @@ Sidebar Toggle
         }
 
        
-        // Shared desktop and mobile navigation
-        // Load the current centralized menu before MeanMenu copies it.
-        // Change this version when publishing another nav-menu.js revision.
-        const sharedNavUrl = "/assets/js/nav-menu.js?v=3";
-
-        function initializeNavigation() {
-            // Menu Active
-            const currentPath = window.location.pathname.split('/').pop();
-            const menuLinks = document.querySelectorAll('.multipage-menu a');
-            menuLinks.forEach(link => {
-                const linkPath = link.getAttribute('href');
-                if (linkPath === currentPath || (currentPath === '' && linkPath === 'index.html')) {
-                    link.classList.add('active');
-                    let parentLi = link.parentElement;
-                    while (parentLi) {
-                        if (parentLi.tagName === 'LI') {
-                            parentLi.classList.add('active');
-                        }
-                        parentLi = parentLi.parentElement;
+        // Menu Active
+        const currentPath = window.location.pathname.split('/').pop();
+        const menuLinks = document.querySelectorAll('.multipage-menu a');
+        menuLinks.forEach(link => {
+            const href = link.getAttribute('href') || '';
+            const linkPath = href.replace(/^[/]/, '');
+            const isHome = currentPath === '' || currentPath === 'index.html';
+            if ((linkPath && linkPath === currentPath) || (isHome && (href === '/' || linkPath === 'index.html'))) {
+                link.classList.add('active');
+                let parentLi = link.parentElement;
+                while (parentLi) {
+                    if (parentLi.tagName === 'LI') {
+                        parentLi.classList.add('active');
                     }
+                    parentLi = parentLi.parentElement;
                 }
-            });
-
-            /* Mobile Menu Js */
-            var mobileSource = $("#mobile-menu");
-            if (!mobileSource.length) {
-                mobileSource = $("#mobile-menu-two");
             }
-            if (mobileSource.length && typeof $.fn.meanmenu === "function") {
-                mobileSource.meanmenu({
-                    meanMenuContainer: ".mobile-menu",
-                    meanScreenWidth: "1199",
-                    meanExpand: ['<i class="fa-regular fa-plus"></i>'],
-                });
-            }
-        }
+        });
 
-        function loadSharedNavigation() {
-            const navs = document.querySelectorAll('#mobile-menu, #mobile-menu-two');
-            const isFalconCore = /^(www[.])?falconcoreind[.]com$/i.test(window.location.hostname);
 
-            // Keep the original initialization on other sites or headers.
-            if (!isFalconCore || !navs.length) {
-                initializeNavigation();
-                return;
-            }
-
-            const expectedUrl = new URL(sharedNavUrl, window.location.origin).href;
-            const currentScriptPresent = Array.from(document.querySelectorAll('script[src]'))
-                .some(script => script.src === expectedUrl);
-            const allMenusFilled = Array.from(navs).every(nav =>
-                nav.querySelector('ul.multipage-menu li a')
-            );
-
-            // A page with the current script already loaded needs no duplicate load.
-            if (currentScriptPresent && allMenusFilled) {
-                initializeNavigation();
-                return;
-            }
-
-            // Older or missing page-level script references are handled here.
-            // On a loading error, preserve the existing navigation as a fallback.
-            const sharedScript = document.createElement('script');
-            sharedScript.src = sharedNavUrl;
-            sharedScript.async = true;
-            sharedScript.onload = initializeNavigation;
-            sharedScript.onerror = function () {
-                console.warn('Shared navigation could not be loaded; using existing menu.');
-                initializeNavigation();
-            };
-            document.head.appendChild(sharedScript);
-        }
-
-        loadSharedNavigation();
-
+        /* Mobile Menu Js */
+        $("#mobile-menu").meanmenu({
+            meanMenuContainer: ".mobile-menu",
+            meanScreenWidth: "1199",
+            meanExpand: ['<i class="fa-regular fa-plus"></i>'],
+        });
 
         /*======================================
           One Page overlay close
