@@ -78,6 +78,7 @@
                                         <li><a href="/fiberglass-ayurvedic-products.html">Fiberglass Ayurvedic Products</a></li>
                                         <li><a href="/fiberglass-bathroom-products.html">Fiberglass Bathroom Products</a></li>
                                         <li><a href="/fiberglass-plant-pots.html">Fiberglass Plant Pots</a></li>
+                                        <li><a href="/grp-frp-lining-services.html">GRP and FRP Lining</a></li>
                                     </ul>
                                 </li>
 
