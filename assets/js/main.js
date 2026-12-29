@@ -82,8 +82,12 @@
                                 </li>
 
                                 <!-- elements menu -->
-                                <li class="has-mega-menu menu-item-has-children">
+                                <li class="menu-item-has-children">
                                     <a href="javascript:void(0)">Services</a>
+                                    <ul class="submenu last-children">
+                                        <li><a href="/frp-lining-services-uae.html">FRP Lining Services</a></li>
+                                        <li><a href="/grp-lining-services-uae.html">GRP Lining Services</a></li>
+                                    </ul>
                                 </li>
                                 <li class="menu-item-has-children">
                                     <a href="#">Gallery</a>
@@ -190,8 +194,12 @@
                                     </ul>
                                 </li>
                                 <!-- elements menu -->
-                                <li class="has-mega-menu menu-item-has-children">
+                                <li class="menu-item-has-children">
                                     <a href="javascript:void(0)">Services</a>
+                                    <ul class="submenu last-children">
+                                        <li><a href="/frp-lining-services-uae.html">FRP Lining Services</a></li>
+                                        <li><a href="/grp-lining-services-uae.html">GRP Lining Services</a></li>
+                                    </ul>
                                 </li>
                                 <li class="menu-item-has-children">
                                     <a href="#">Gallery</a>
@@ -1182,4 +1190,3 @@ Sidebar Toggle
     });
 
 })(jQuery);
-
